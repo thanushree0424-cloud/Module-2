@@ -12,8 +12,19 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+```
+def result(a, b):
+    print("Modulo:", a % b)
+
+x = int(input("Enter first number: "))
+y = int(input("Enter second number: "))
+result(x, y)
+```
 
 ## Output
 
+<img width="760" height="366" alt="image" src="https://github.com/user-attachments/assets/e1ec1dd5-fa96-4afe-ae90-804e42712fef" />
+
+
 ## Result
+Thus the Python program to calculate the modulo using a function was executed successfully and the output is verified.
