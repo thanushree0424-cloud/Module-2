@@ -12,7 +12,7 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-```
+```python
 def result(a, b):
     print("Modulo:", a % b)
 
