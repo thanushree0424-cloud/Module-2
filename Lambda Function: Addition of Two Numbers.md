@@ -9,7 +9,7 @@ To write a Python program that defines a **lambda function** which takes two arg
 3. Call the function with the user inputs and print the result.
 
 ## 🧾 Program
-```
+```python
 x = int(input("Enter first number: "))
 y = int(input("Enter second number: "))
 f = lambda a, b: a + b
